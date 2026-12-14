@@ -1,0 +1,21 @@
+D=5 p=5 n=1. 12 tests, 0 non-graphs, 1 cubic seeds, stabilizer weight 1/21. PASS
+D=7 p=7 n=1. 16 tests, 4 non-graphs, 3 cubic seeds, stabilizer weight 1/15. PASS
+D=9 p=3 n=2. 8 tests, 2 non-graphs, 1 cubic seeds, stabilizer weight 5/77. PASS
+D=11 p=11 n=1. 24 tests, 0 non-graphs, 1 cubic seeds, stabilizer weight 7/117. PASS
+D=13 p=13 n=1. 28 tests, 4 non-graphs, 3 cubic seeds, stabilizer weight 3/55. PASS
+D=25 both trace identities and the noncube test PASS
+D=25 p=5 n=2. 12 tests, 0 non-graphs, 3 cubic seeds, stabilizer weight 7/207. PASS
+D=25 special mixture 16/27 and 11/27 on both cubic families PASS
+D=27 p=3 n=3. 8 tests, 2 non-graphs, 1 cubic seeds, stabilizer weight 23/725. PASS
+D=49 p=7 n=2. 16 tests, 4 non-graphs, 3 cubic seeds, stabilizer weight 15/799. PASS
+PASS 124 exact commutant tests. Weight perturbation detected by 76 tests.
+PASS symmetric projection entries, D=3,4,5,7 and weights for D=5 through 500
+PASS D=5, 35 unordered triples, including repetitions
+PASS D=7, 84 unordered triples, including repetitions
+PASS two-qutrit seed x^3 - 3xy^2 modulo 9
+PASS D=9, 165 unordered triples, including repetitions
+PASS D=11, 286 unordered triples, including repetitions
+PASS D=13, 455 unordered triples, including repetitions
+PASS D=25, 2925 unordered triples, including repetitions
+PASS D=27, 3654 unordered triples, including repetitions
+PASS D=49, 20825 unordered triples, including repetitions
