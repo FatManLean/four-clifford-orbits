@@ -8,6 +8,8 @@ How many starting states are needed to reproduce the measurement statistics of u
 
 The motivating question appears in Zhu, Mao and Yi, [*Third moments of qudit Clifford orbits and 3-designs based on magic orbits*](https://arxiv.org/abs/2410.13575v1), Section X C, immediately after equation (224) on pages 41–42 of the preprint.
 
+**Later results.** For prime local dimension at least five, later drafts in this project reduce four orbits to one for two or more systems ([Multi-Qudit-Clifford-Orbit-Designs](https://github.com/FatManLean/Multi-Qudit-Clifford-Orbit-Designs)) and for one system with p ≡ 2 (mod 3) ([Single-Clifford-Orbit-3-Designs](https://github.com/FatManLean/Single-Clifford-Orbit-3-Designs)). For one system with p ≡ 1 (mod 3), single orbits are certified for every such prime through 1297. The four-orbit bound is still this project's best general bound there from p = 1303.
+
 ## Main claims
 
 - **Pages 2–3.** For any positive number of systems with prime local dimension at least five, at most four Clifford orbits suffice. The bound concerns the number of orbits. Each orbit can contain many states.
