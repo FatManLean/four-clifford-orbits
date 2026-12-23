@@ -57,7 +57,7 @@ Zhu, Mao and Yi [1, Sec. X C, after Eq. (224)] ask whether the number of Cliffor
 
 \boxnote{\textbf{Theorem 1.} Let $D=p^n$, where $p\ge5$ is prime and $n\ge1$. A mixture of at most $1+\gcd(3,D-1)\le4$ uniform orbits of the full $n$-qudit Clifford group is an exact complex projective 3-design. The construction works for $p=3$, $n\ge2$ with two orbits using a lifted phase.}
 
-The four-orbit bound appeared earlier in [5], and one orbit was already known to suffice for $p=3$. Page 3 compares prior and later results.
+A Zenodo record [5], since removed, stated the four-orbit bound before draft 1. One orbit was already known to suffice for $p=3$. Page 3 compares prior and later results.
 
 \sub{The sampling rule for $p\ge5$}
 Set $K=\FF_D$ and label computational basis vectors by $x\in K$ in a fixed $\FF_p$-basis. Put $\chi(t)=\exp(2\pi i\Tr_{K/\FF_p}(t)/p)$. Define
@@ -132,7 +132,7 @@ For $r\in K^*$ the permutation $x\mapsto rx$ is an invertible $\FF_p$-linear rel
 \boxnote{This completes the proof for every $p\ge5$. For $D=5$ the stabilizer weight is $1/21$. For $D=25$ it is $7/207$. The two-cubic recipe on page 7 for $D=25$ is a different mixture with no stabilizer component.}
 
 \sub{2.4 \quad Prior and later results}
-Record [5], dated 8 December 2026, states the four-orbit bound for every prime $p$ and every $n$, with the same $w$ for $p\ge5$, and two orbits if $p\equiv2\pmod3$ or $3\mid n$. We compared only its abstract. Theorem 27 of [1] gives four, or two if $3\mid n$, for $p\equiv1\pmod3$ and $n\ne2$ under a Gauss-sum condition. Later drafts here need one orbit for $p\ge5$ if $n\ge2$ [7] or $p\equiv2\pmod3$ [8]. For $n=1$ and $p\equiv1\pmod3$, three always suffice and one is certified through $p=2503$ [8].
+Record [5], dated 8 December 2026 and since removed by Zenodo, stated the four-orbit bound for every prime $p$ and every $n$, with the same $w$ for $p\ge5$, and two orbits if $p\equiv2\pmod3$ or $3\mid n$. We compared only its abstract. Theorem 27 of [1] gives four, or two if $3\mid n$, for $p\equiv1\pmod3$ and $n\ne2$ under a Gauss-sum condition. Later drafts here need one orbit for $p\ge5$ if $n\ge2$ [7] or $p\equiv2\pmod3$ [8]. For $n=1$ and $p\equiv1\pmod3$, three always suffice and one is certified through $p=2503$ [8].
 
 \pg{03 \quad CHARACTERISTIC THREE}{A ninth-root version for qutrits}
 One orbit is already known to suffice for $p=3$, with explicit product seeds [1, Eqs. (225)--(227)]. This page does not improve that count. It shows how the argument of pages 2--3 extends to characteristic three.
@@ -233,7 +233,7 @@ One or two copies give only $1/2$ by page 2. These priors differ from the design
 \sub{What is being claimed}
 The construction gives a weighted projective design. Sampling a whole orbit uniformly after choosing its seed makes the distribution uniform within each orbit. No assertion is made about equal weights across all rays, minimum cardinality, unitary designs, or the efficiency of preparing the seeds. The use of general multivariate cubic phases is essential to the scope of this answer. We impose no restriction that a seed must be a product of single-qudit magic states.
 
-The constant bound in Theorem 1 responds to the orbit-count question as worded in the public preprint [1], pp. 41--42. The single-qudit case at $p\equiv2\pmod3$ agrees with Eq. (224) there. Page 3 describes the earlier results in [1] and [5]. We make no claim of historical priority. The proof does not use the proposed global bounds on stabilizer entropy for two qutrits or two ququints.
+The constant bound in Theorem 1 responds to the orbit-count question as worded in the public preprint [1], pp. 41--42. The single-qudit case at $p\equiv2\pmod3$ agrees with Eq. (224) there. Page 3 describes [1] and the removed record [5]. We make no claim of historical priority. The proof does not use the proposed global bounds on stabilizer entropy for two qutrits or two ququints.
 
 \sub{Reproducing the finite checks}
 Run \texttt{python3 check\_design.py} and \texttt{python3 check\_phases.py} from the repository root with Python 3.9 or later and assertions enabled. Neither script requires third-party packages.
@@ -250,7 +250,7 @@ The first script enumerates all stochastic Lagrangian subspaces in each test cas
 
 [4] B. S. Damski, R. Bistro\'n, D. Ponterio, J. Czartowski and K. \.Zyczkowski, \emph{Product Weyl--Heisenberg covariant mutually unbiased bases and extremal non-stabilizerness}, \href{https://arxiv.org/abs/2603.15550v2}{arXiv:2603.15550v2}.
 
-[5] \emph{Exact projective three-designs from at most four Clifford orbits in prime local dimension}, \href{https://zenodo.org/records/24959106}{Zenodo record 24959106}, 8 December 2026.
+[5] \emph{Exact projective three-designs from at most four Clifford orbits in prime local dimension}, \href{https://zenodo.org/records/24959106}{Zenodo record 24959106}, 8 December 2026. Removed by Zenodo on 18 December 2026 (stated reason: spam). Only the abstract was seen.
 
 [6] J. T. Iosue, T. C. Mooney, A. Ehrenberg and A. V. Gorshkov, \emph{Projective toric designs, quantum state designs, and mutually unbiased bases}, \href{https://doi.org/10.22331/q-2024-12-03-1546}{Quantum 8, 1546 (2024)}.
 
