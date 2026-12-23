@@ -1,6 +1,6 @@
 # Four Clifford orbits suffice for exact projective 3-designs
 
-**Research draft 1 · 14 December 2026 · FatManLean**
+**Research draft 2 · 22 December 2026 · FatManLean** (draft 1: 14 December 2026)
 
 [Read the eight-page paper](Four-Clifford-Orbits.pdf) · [LaTeX source](Four-Clifford-Orbits.tex) · [Verification output](checks.txt)
 
@@ -13,7 +13,7 @@ The motivating question appears in Zhu, Mao and Yi, [*Third moments of qudit Cli
 ## Main claims
 
 - **Pages 2–3.** For any positive number of systems with prime local dimension at least five, at most four Clifford orbits suffice. The bound concerns the number of orbits. Each orbit can contain many states.
-- **Page 4.** A construction with ninth roots of unity gives two orbits for two or more qutrits.
+- **Page 4.** A construction with ninth roots of unity gives two orbits for two or more qutrits. This does not improve the known count of one.
 - **Pages 5–7.** Two orbits suffice in additional cases. For two five-level systems, the draft gives weights of 16/27 and 11/27 on two cubic orbits, both at stabilizer purity 49/625.
 
 The argument concerns weighted complex projective 3-designs. It does not establish the minimum possible number of orbits or a global bound on stabilizer entropy.
@@ -39,7 +39,7 @@ To compile the paper, run `pdflatex Four-Clifford-Orbits.tex` twice with Latin M
 
 ## Authorship and review
 
-FatManLean directed the project. ChatGPT generated the mathematical arguments, manuscript and code. This draft is open for independent review. It has not been peer reviewed or formally verified. No claim of historical priority is made.
+FatManLean directed the project. ChatGPT generated the mathematical arguments, manuscript and code. Claude revised the citations and comparisons in draft 2. This draft is open for independent review. It has not been peer reviewed or formally verified. No claim of historical priority is made.
 
 Corrections and references to related constructions are welcome through GitHub Issues. Please identify the page and equation or the script and failing check.
 
