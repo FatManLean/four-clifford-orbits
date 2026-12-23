@@ -33,7 +33,7 @@ python3 -I check_phases.py
 
 [checks.txt](checks.txt) records the output of both commands in order under Python 3.12.16. The finite checks support review of the proof. They cannot establish the result in every dimension.
 
-To check file integrity on a system with GNU coreutils, run `sha256sum -c SHA256SUMS.txt` on the original files. The [manifest](SHA256SUMS.txt) covers the six other files, including the supplied PDF. A locally rebuilt PDF may have different metadata.
+To check file integrity on a system with GNU coreutils, run `sha256sum -c SHA256SUMS.txt` on the original files. The [manifest](SHA256SUMS.txt) covers the eight other files, including the supplied PDF. A locally rebuilt PDF may have different metadata.
 
 To compile the paper, run `pdflatex Four-Clifford-Orbits.tex` twice with Latin Modern and the LaTeX packages listed at the top of the source installed.
 
@@ -42,3 +42,7 @@ To compile the paper, run `pdflatex Four-Clifford-Orbits.tex` twice with Latin M
 FatManLean directed the project. ChatGPT generated the mathematical arguments, manuscript and code. This draft is open for independent review. It has not been peer reviewed or formally verified. No claim of historical priority is made.
 
 Corrections and references to related constructions are welcome through GitHub Issues. Please identify the page and equation or the script and failing check.
+
+## License
+
+Code: [MIT](LICENSE-MIT). Recorded output: CC BY 4.0. See [LICENSE](LICENSE) for scope. The manuscript is not covered by these licenses.
