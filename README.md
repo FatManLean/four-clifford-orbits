@@ -45,4 +45,4 @@ Corrections and references to related constructions are welcome through GitHub I
 
 ## License
 
-Papers, notes and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so anyone may share, adapt and build on them with credit. Code: [MIT](LICENSE-MIT). See [LICENSE](LICENSE) for the suggested attribution.
+Everything in this repository, including the papers, notes, data and code, is licensed under [CC BY 4.0](LICENSE) (Creative Commons Attribution 4.0 International). Anyone may share, adapt and build on it for any purpose, with credit. Suggested attribution: FatManLean (2026), four-clifford-orbits, https://github.com/FatManLean/four-clifford-orbits, CC BY 4.0.
