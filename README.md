@@ -45,4 +45,4 @@ Corrections and references to related constructions are welcome through GitHub I
 
 ## License
 
-Code: [MIT](LICENSE-MIT). Recorded output: CC BY 4.0. See [LICENSE](LICENSE) for scope. The manuscript is not covered by these licenses.
+Papers, notes and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so anyone may share, adapt and build on them with credit. Code: [MIT](LICENSE-MIT). See [LICENSE](LICENSE) for the suggested attribution.
